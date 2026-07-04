@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <h1>Temperature conversion:</h1>
+        <input type="number" id="tbx" value="0">
+        <br>
+
+        <input type="radio" id="fh" name="unit">
+        <label for="fh">Celsius ➡️ Fahrenheit</label>
+        <br>
+
+        <input type="radio" id="cel" name="unit"> 
+        <label for="cel"> Fahrenheit ➡️ Celcius</label></label>
+        <br>
+        <button type="button" onclick="convert()">Submit</button>
+        <p id="res"></p>
+    </form>
+    <footer>KARACHU</footer>
+
+
+    <script src="index.js" defer></script>
+</body>
+</html>
